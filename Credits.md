@@ -4,4 +4,4 @@ A big Thank you goes to the following developers
 
 - All People coding and supporting the FullCalendar over all those years. 
 
-- My SharePoint Colleagues for support and ideas!
+- My SharePoint Colleagues David and Marcel for support and ideas!
