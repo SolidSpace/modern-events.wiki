@@ -1,1 +1,2 @@
-t.b.d
+Thanks to people who build the js calendar. The site and list selection dialog fits my needs and so i integrated this in my project.
+https://github.com/SharePoint/sp-dev-fx-webparts/tree/master/samples/js-modern-calendar
