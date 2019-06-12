@@ -7,7 +7,7 @@ Please read this before installing the Webpart
 * Follow this tutorial if you don't know how to set up a Site Collection App Catalog
 
 https://docs.microsoft.com/en-us/sharepoint/use-app-catalog
-# Download
+## Download
 Click here to download (comming soon)
 
 
