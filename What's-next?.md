@@ -1,3 +1,3 @@
 Planned Features Version 2
 * Add support for custom lists
-* Colored Categories
+* Add new Categories to your list
