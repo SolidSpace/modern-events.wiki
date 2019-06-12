@@ -1,4 +1,4 @@
-Welcome to the modern-events SPFX Webpart Projects Wiki Pages. 
+Welcome to the modern-events SPFX Webpart Wiki Pages. 
 
 In this wiki you will find further informations about the following topics.
 
