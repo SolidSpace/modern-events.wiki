@@ -8,6 +8,6 @@ Please read this before installing the Webpart
 
 https://docs.microsoft.com/en-us/sharepoint/use-app-catalog
 ## Download
-Click here to download (comming soon)
+click [here](https://github.com/SolidSpace/modern-events/blob/master/bin/v1.0.0.5/modern-events.sppkg) to download
 
 
