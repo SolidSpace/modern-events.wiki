@@ -1,5 +1,5 @@
 Please read this before installing the Webpart
-* The Webpart requires a classic Calendar List. It will not create a list during the installation process.
+* The Webpart requires a classic Calendar List. It will not create a list during the installation process. You can select the list in the Webpart Properties.
 * In Version 1 only calendar lists can be used as Data Source. It is planned to add a functionality for custom lists.
 * A Tenant or Site Collection App Catalog is required to install this Webpart
 * Download the fullpackage here and upload it to your tenant app catalog or site collection app catalog.
