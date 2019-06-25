@@ -7,3 +7,4 @@
 * List View
 * Enable disable Calendar,Week, List Views
 * Determines List Access rights
+------------------------------------------------------------------------------------------
