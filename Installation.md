@@ -1,4 +1,5 @@
 Please read this before installing the Webpart
+* Not working in IE11 and there is no fix planned for this
 * This Project is build on SPFX Framework Version 1.8
 * The Webpart requires a classic Calendar List. It will not create a list during the installation process. You can select the list in the Webpart Properties.
 * Only calendar lists can be used as Data Source in the current version. It is planned to add a functionality for custom lists.
