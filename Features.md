@@ -1,3 +1,9 @@
+**Version 2**
+* Drag and Drop Support (can be disabled in Webpart Properties)
+* SharePoint Custom List as Data Source (Select Event List or Custom List as Source)
+* New Entry when clicking on a Date  (can be disabled in Webpart Properties)
+
+
 **Version 1**
 * Use old Event List in Modern Look
 * Select Calendar List from Dropdown
